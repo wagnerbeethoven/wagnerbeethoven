@@ -10,8 +10,8 @@ More about me:
 
 * Living in 🌴 Olinda, Pernambuco, Brazil.
 * Interested in accessibility, open source, UX Research, Design Systems, prototyping, and the intersection of design and technology.
-* I mentor designers through [ADPList](ADPLIST_URL).
-* I write about design, technology, accessibility, work, and other things in my [newsletter](NEWSLETTER_URL).
+* I mentor designers through [ADPList](https://adplist.org/mentors/wagner-beethoven).
+* I write about design, technology, accessibility, work, and other things in my [newsletter](https://a11yhubbr.substack.com/).
 * Comics, literature, music, horror, and way too many side projects are usually somewhere nearby.
 * Find my work at [wagnerbeethoven.com.br](https://wagnerbeethoven.com.br).
 * Connect with me on [LinkedIn](https://linkedin.com/in/wagnerbeethoven), [Behance](https://behance.net/wagnerbeethoven), and [Bluesky](https://bsky.app/profile/wagnerbeethoven.com.br).
