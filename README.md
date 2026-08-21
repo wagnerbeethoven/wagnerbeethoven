@@ -2,7 +2,7 @@
 
 I'm **Wagner Beethoven**, a Senior Product Designer working across UX, accessibility, Design Systems, and digital products.
 
-I design and build things too. Some of my projects include [♻️ Ecoleta](https://ecoleta.app.br), [SOE](https://soe.app.br), [📚 Minha Lombada](https://minhalombada.com.br), [Kit de Design](https://kitdedesign.com.br), and [🔌 Selection to Variables](https://www.figma.com/community/plugin/1615136997796434946/selection-to-variables), a free Figma plugin.
+I design and build things too. Some of my projects include [Ecoleta](https://ecoleta.app.br), [SOE](https://soe.app.br), [Lombada](https://minhalombada.com.br), [Kit de Design](https://kitdedesign.com.br), and [Selection to Variables](https://www.figma.com/community/plugin/1615136997796434946/selection-to-variables), a free Figma plugin.
 
 Accessibility is a big part of my work. I host [🎙️ Foco Acessível](https://focoacessivel.com.br), a Brazilian podcast about digital accessibility, and I'm building [A11YBR](http://a11yhubbr.com.br), a hub for accessibility resources in Portuguese.
 
