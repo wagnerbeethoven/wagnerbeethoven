@@ -1,17 +1,23 @@
-# 👋 Hi there
+# Wagner Beethoven
 
-I'm **Wagner Beethoven**, a Senior Product Designer working across UX, accessibility, Design Systems, and digital products.
+Senior Product Designer in Olinda, Brazil 🌴. I work with UX, accessibility and Design Systems, and I build what I design.
 
-I design and build things too. Some of my projects include [Ecoleta](https://ecoleta.app.br), [SOE](https://soe.app.br), [Lombada](https://minhalombada.com.br), [Kit de Design](https://kitdedesign.com.br), and [Selection to Variables](https://www.figma.com/community/plugin/1615136997796434946/selection-to-variables), a free Figma plugin.
+## Projects
 
-Accessibility is a big part of my work. I host [🎙️ Foco Acessível](https://focoacessivel.com.br), a Brazilian podcast about digital accessibility, and I'm building [A11YBR](http://a11yhubbr.com.br), a hub for accessibility resources in Portuguese.
+- [A11YBR](https://a11yhubbr.com.br): collaborative hub for accessibility resources in Portuguese
+- [Foco Acessível](https://focoacessivel.com.br): 🎙️ Brazilian podcast about digital accessibility
+- [Ecoleta](https://ecoleta.app.br): connects people who want to recycle with waste picker cooperatives
+- [SOE](https://soe.app.br): links each requirement of a call for proposals to the part of the proposal that answers it
+- [Lombada](https://minhalombada.com.br): digital bookshelf for comics published in Brazil
+- [Kit de Design](https://kitdedesign.com.br): library of methods and tools for product design and research
+- [Selection to Variables](https://www.figma.com/community/plugin/1615136997796434946/selection-to-variables): free Figma plugin
 
-More about me:
+## Also
 
-* Living in 🌴 Olinda, Pernambuco, Brazil.
-* Interested in accessibility, open source, UX Research, Design Systems, prototyping, and the intersection of design and technology.
-* I mentor designers through [ADPList](https://adplist.org/mentors/wagner-beethoven).
-* I write about design, technology, accessibility, work, and other things in my [newsletter](https://a11yhubbr.substack.com/).
-* Comics, literature, music, horror, and way too many side projects are usually somewhere nearby.
-* Find my work at [wagnerbeethoven.com.br](https://wagnerbeethoven.com.br).
-* Connect with me on [LinkedIn](https://linkedin.com/in/wagnerbeethoven), [Behance](https://behance.net/wagnerbeethoven), and [Bluesky](https://bsky.app/profile/wagnerbeethoven.com.br).
+- I mentor designers on [ADPList](https://adplist.org/mentors/wagner-beethoven)
+- I write about design, technology, accessibility and work in my [newsletter](https://a11yhubbr.substack.com/)
+- Comics, literature, music, horror and way too many side projects are usually somewhere nearby
+
+## Find me
+
+[Website](https://wagnerbeethoven.com.br) · [LinkedIn](https://linkedin.com/in/wagnerbeethoven) · [Behance](https://behance.net/wagnerbeethoven) · [Bluesky](https://bsky.app/profile/wagnerbeethoven.com.br)
